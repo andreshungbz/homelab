@@ -19,7 +19,7 @@ linked_repo = "homelab"
 run_directory = "stacks/actualbudget"
 file_paths = ["compose.yaml"]
 additional_env_files = [
-  { path = ".env", track = false }
+  { path = "/home/packet/Projects/homelab/stacks/actualbudget/.env", track = false }
 ]
 
 ##
@@ -38,7 +38,7 @@ linked_repo = "homelab"
 run_directory = "stacks/adguardhome"
 file_paths = ["compose.yaml"]
 additional_env_files = [
-  { path = ".env", track = false }
+  { path = "/home/packet/Projects/homelab/stacks/adguardhome/.env", track = false }
 ]
 
 ##
@@ -56,9 +56,6 @@ auto_update = true
 linked_repo = "homelab"
 run_directory = "stacks/bentopdf"
 file_paths = ["compose.yaml"]
-additional_env_files = [
-  { path = ".env", track = false }
-]
 
 ##
 
@@ -75,9 +72,6 @@ auto_update = true
 linked_repo = "homelab"
 run_directory = "stacks/glances"
 file_paths = ["compose.yaml"]
-additional_env_files = [
-  { path = ".env", track = false }
-]
 
 ##
 
@@ -95,7 +89,7 @@ linked_repo = "homelab"
 run_directory = "stacks/homepage"
 file_paths = ["compose.yaml"]
 additional_env_files = [
-  { path = ".env", track = false }
+  { path = "/home/packet/Projects/homelab/stacks/homepage/.env", track = false }
 ]
 
 ##
@@ -114,7 +108,7 @@ linked_repo = "homelab"
 run_directory = "stacks/karakeep"
 file_paths = ["compose.yaml"]
 additional_env_files = [
-  { path = ".env", track = false }
+  { path = "/home/packet/Projects/homelab/stacks/karakeep/.env", track = false }
 ]
 
 ##
@@ -138,7 +132,7 @@ linked_repo = "homelab"
 run_directory = "stacks/mediaserver"
 file_paths = ["compose.yaml"]
 additional_env_files = [
-  { path = ".env", track = false }
+  { path = "/home/packet/Projects/homelab/stacks/mediaserver/.env", track = false }
 ]
 
 ##
@@ -157,7 +151,7 @@ linked_repo = "homelab"
 run_directory = "stacks/miniflux"
 file_paths = ["compose.yaml"]
 additional_env_files = [
-  { path = ".env", track = false }
+  { path = "/home/packet/Projects/homelab/stacks/miniflux/.env", track = false }
 ]
 
 ##
@@ -171,7 +165,7 @@ auto_update = true
 files_on_host = true
 run_directory = "/home/packet/Projects/mus-luc"
 additional_env_files = [
-  { path = ".env", track = false }
+  { path = "/home/packet/Projects/mus-luc/.env", track = false }
 ]
 
 ##
@@ -190,7 +184,7 @@ linked_repo = "homelab"
 run_directory = "stacks/paperlessngx"
 file_paths = ["compose.yaml"]
 additional_env_files = [
-  { path = ".env", track = false }
+  { path = "/home/packet/Projects/homelab/stacks/paperlessngx/.env", track = false }
 ]
 
 ##
@@ -209,7 +203,7 @@ linked_repo = "homelab"
 run_directory = "stacks/termix"
 file_paths = ["compose.yaml"]
 additional_env_files = [
-  { path = ".env", track = false }
+  { path = "/home/packet/Projects/homelab/stacks/termix/.env", track = false }
 ]
 
 ##
@@ -228,7 +222,7 @@ linked_repo = "homelab"
 run_directory = "stacks/trek"
 file_paths = ["compose.yaml"]
 additional_env_files = [
-  { path = ".env", track = false }
+  { path = "/home/packet/Projects/homelab/stacks/trek/.env", track = false }
 ]
 
 ##
@@ -247,7 +241,7 @@ linked_repo = "homelab"
 run_directory = "stacks/trilium"
 file_paths = ["compose.yaml"]
 additional_env_files = [
-  { path = ".env", track = false }
+  { path = "/home/packet/Projects/homelab/stacks/trilium/.env", track = false }
 ]
 
 ##
@@ -266,7 +260,7 @@ linked_repo = "homelab"
 run_directory = "stacks/uptimekuma"
 file_paths = ["compose.yaml"]
 additional_env_files = [
-  { path = ".env", track = false }
+  { path = "/home/packet/Projects/homelab/stacks/uptimekuma/.env", track = false }
 ]
 
 ##
@@ -285,7 +279,7 @@ linked_repo = "homelab"
 run_directory = "stacks/vikunja"
 file_paths = ["compose.yaml"]
 additional_env_files = [
-  { path = ".env", track = false }
+  { path = "/home/packet/Projects/homelab/stacks/vikunja/.env", track = false }
 ]
 
 ##
