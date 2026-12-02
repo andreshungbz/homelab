@@ -157,20 +157,6 @@ additional_env_files = [
 ##
 
 [[stack]]
-name = "mus-luc"
-tags = ["cloudflare"]
-[stack.config]
-server = "dragon"
-auto_update = true
-files_on_host = true
-run_directory = "/home/packet/Projects/mus-luc"
-additional_env_files = [
-  { path = "/home/packet/Projects/mus-luc/.env", track = false }
-]
-
-##
-
-[[stack]]
 name = "paperlessngx"
 tags = ["app"]
 [stack.config]
