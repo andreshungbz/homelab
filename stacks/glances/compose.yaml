@@ -18,7 +18,7 @@ services:
       PYTHONPYCACHEPREFIX: /tmp/py_caches
       TZ: ${TZ:-America/Belize}
     healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:6214/api/4/status"]
+      test: ["CMD", "curl", "-f", "http://localhost:6214/api/5/status"]
       interval: 30s
       timeout: 10s
       retries: 3
