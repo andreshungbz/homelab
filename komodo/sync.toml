@@ -270,6 +270,24 @@ additional_env_files = [
 
 ##
 
+[[stack]]
+name = "cloudflared"
+tags = ["cloudflare"]
+[stack.config]
+server = "dragon"
+links = [
+  "https://developers.cloudflare.com/tunnel"
+]
+auto_update = true
+linked_repo = "homelab"
+run_directory = "stacks/cloudflared"
+file_paths = ["compose.yaml"]
+additional_env_files = [
+  { path = "/home/packet/Projects/homelab/stacks/cloudflared/.env", track = false }
+]
+
+##
+
 [[repo]]
 name = "homelab"
 [repo.config]
